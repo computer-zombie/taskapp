@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\Softwares\\TopRightTasks\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|c:\\projects\\softwares\\toprighttasks\\src\\toprighttasks\\services\\schedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|solutionrelative:toprighttasks\\services\\schedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|c:\\projects\\softwares\\toprighttasks\\src\\toprighttasks\\toprighttasks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|solutionrelative:toprighttasks\\toprighttasks.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|c:\\projects\\softwares\\toprighttasks\\src\\toprighttasks\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|solutionrelative:toprighttasks\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|c:\\projects\\softwares\\toprighttasks\\src\\toprighttasks\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|solutionrelative:toprighttasks\\app.manifest||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|..\\tests\\TopRightTasks.UnitTests\\TopRightTasks.UnitTests.csproj|c:\\projects\\softwares\\toprighttasks\\tests\\toprighttasks.unittests\\timeformattertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|c:\\projects\\softwares\\toprighttasks\\src\\toprighttasks\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|TopRightTasks\\TopRightTasks.csproj|solutionrelative:toprighttasks\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SchedulerService.cs",
+              "DocumentMoniker": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\Services\\SchedulerService.cs",
+              "RelativeDocumentMoniker": "TopRightTasks\\Services\\SchedulerService.cs",
+              "ToolTip": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\Services\\SchedulerService.cs",
+              "RelativeToolTip": "TopRightTasks\\Services\\SchedulerService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAwE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:14:44.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "TopRightTasks\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "TopRightTasks\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAA8wLcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T18:13:50.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TopRightTasks.csproj",
+              "DocumentMoniker": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\TopRightTasks.csproj",
+              "RelativeDocumentMoniker": "TopRightTasks\\TopRightTasks.csproj",
+              "ToolTip": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\TopRightTasks.csproj",
+              "RelativeToolTip": "TopRightTasks\\TopRightTasks.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-09T10:01:56.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "app.manifest",
+              "DocumentMoniker": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\app.manifest",
+              "RelativeDocumentMoniker": "TopRightTasks\\app.manifest",
+              "ToolTip": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\app.manifest",
+              "RelativeToolTip": "TopRightTasks\\app.manifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001203|",
+              "WhenOpened": "2026-03-09T09:45:58.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\App.xaml.cs",
+              "RelativeDocumentMoniker": "TopRightTasks\\App.xaml.cs",
+              "ToolTip": "C:\\Projects\\Softwares\\TopRightTasks\\src\\TopRightTasks\\App.xaml.cs",
+              "RelativeToolTip": "TopRightTasks\\App.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T10:22:46.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TimeFormatterTests.cs",
+              "DocumentMoniker": "C:\\Projects\\Softwares\\TopRightTasks\\tests\\TopRightTasks.UnitTests\\TimeFormatterTests.cs",
+              "RelativeDocumentMoniker": "..\\tests\\TopRightTasks.UnitTests\\TimeFormatterTests.cs",
+              "ToolTip": "C:\\Projects\\Softwares\\TopRightTasks\\tests\\TopRightTasks.UnitTests\\TimeFormatterTests.cs",
+              "RelativeToolTip": "..\\tests\\TopRightTasks.UnitTests\\TimeFormatterTests.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwCYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T12:08:55.221Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

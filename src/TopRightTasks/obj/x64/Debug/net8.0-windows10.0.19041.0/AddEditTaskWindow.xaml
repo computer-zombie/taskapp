@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="TopRightTasks.AddEditTaskWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Task">
+
+    <Grid Background="#1E1E1E" Padding="20" RowSpacing="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Title -->
+        <TextBlock Grid.Row="0" Text="Task Details" FontSize="18" FontWeight="SemiBold" Foreground="White"/>
+
+        <!-- Name -->
+        <TextBox x:ConnectionId='2' Grid.Row="1" x:Name="TitleBox" Header="Title" PlaceholderText="Task title"/>
+
+        <!-- Date & Time pickers -->
+        <Grid Grid.Row="2" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <DatePicker x:ConnectionId='22' Grid.Column="0" x:Name="StartDatePicker" Header="Start Date"/>
+            <TimePicker x:ConnectionId='23' Grid.Column="1" x:Name="StartTimePicker" Header="Start Time"/>
+        </Grid>
+
+        <Grid Grid.Row="3" ColumnSpacing="8">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <DatePicker x:ConnectionId='20' Grid.Column="0" x:Name="EndDatePicker" Header="End Date"/>
+            <TimePicker x:ConnectionId='21' Grid.Column="1" x:Name="EndTimePicker" Header="End Time"/>
+        </Grid>
+
+        <!-- Color -->
+        <TextBox x:ConnectionId='3' Grid.Row="4" x:Name="ColorBox" Header="Accent Color (hex)" PlaceholderText="#FF0078D7"/>
+
+        <!-- Recurring -->
+        <ToggleSwitch x:ConnectionId='4' Grid.Row="5" x:Name="RecurringToggle" Header="Recurring"
+                                                       />
+
+        <!-- Recurrence options (hidden until recurring enabled) -->
+        <StackPanel x:ConnectionId='5' Grid.Row="6" x:Name="RecurrencePanel" Visibility="Collapsed" Spacing="8">
+            <ComboBox x:ConnectionId='10' x:Name="RecurrenceTypeBox" Header="Repeat" SelectedIndex="0">
+                <ComboBoxItem Content="Daily" Tag="daily"/>
+                <ComboBoxItem Content="Weekly" Tag="weekly"/>
+                <ComboBoxItem Content="Custom days" Tag="custom"/>
+            </ComboBox>
+            <StackPanel x:ConnectionId='11' x:Name="DayPicker" Orientation="Horizontal" Spacing="4">
+                <ToggleButton x:ConnectionId='13' x:Name="MonBtn" Content="Mo"/>
+                <ToggleButton x:ConnectionId='14' x:Name="TueBtn" Content="Tu"/>
+                <ToggleButton x:ConnectionId='15' x:Name="WedBtn" Content="We"/>
+                <ToggleButton x:ConnectionId='16' x:Name="ThuBtn" Content="Th"/>
+                <ToggleButton x:ConnectionId='17' x:Name="FriBtn" Content="Fr"/>
+                <ToggleButton x:ConnectionId='18' x:Name="SatBtn" Content="Sa"/>
+                <ToggleButton x:ConnectionId='19' x:Name="SunBtn" Content="Su"/>
+            </StackPanel>
+            <DatePicker x:ConnectionId='12' x:Name="RecurrenceEndPicker" Header="Repeat until (optional)"/>
+        </StackPanel>
+
+        <!-- Conflict warning -->
+        <InfoBar x:ConnectionId='6' Grid.Row="7" x:Name="ConflictBar"
+                 Severity="Warning"
+                 IsOpen="False"
+                 IsClosable="False"
+                 Title="Schedule conflict"/>
+
+        <!-- Override checkbox -->
+        <CheckBox x:ConnectionId='7' Grid.Row="8" x:Name="OverrideCheck"
+                  Content="Allow overlap (not recommended)"
+                  Visibility="Collapsed"/>
+
+        <!-- Buttons -->
+        <StackPanel Grid.Row="10" Orientation="Horizontal" HorizontalAlignment="Right" Spacing="8">
+            <Button x:ConnectionId='8' x:Name="CancelButton" Content="Cancel"                           />
+            <Button x:ConnectionId='9' x:Name="SaveButton" Content="Save" Style="{StaticResource AccentButtonStyle}"
+                                            />
+        </StackPanel>
+    </Grid>
+</Window>
+

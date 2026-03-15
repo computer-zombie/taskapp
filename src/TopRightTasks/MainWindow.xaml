@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="TopRightTasks.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:TopRightTasks"
+    xmlns:vm="using:TopRightTasks.ViewModels"
+    xmlns:views="using:TopRightTasks.Views"
+    Title="TopRightTasks">
+
+    <Border
+        Background="#1A1A1A"
+        BorderThickness="0"
+        CornerRadius="12"
+        Padding="0">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Header -->
+            <Border Grid.Row="0"
+                    Background="#212121"
+                    Padding="16,5"
+                    Margin="0, 33, 0, 10">
+                <Grid MaxHeight="520">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Clock -->
+                    <TextBlock
+                        x:Name="ClockText"
+                        Grid.Column="0"
+                        FontSize="32"
+                        FontWeight="Light"
+                        Foreground="White"
+                        VerticalAlignment="Center"/>
+
+                    <!-- Action buttons -->
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" Spacing="5" VerticalAlignment="Center">
+                        <Button x:Name="AddButton"
+                                Width="36" Height="36"
+                                Padding="0"
+                                Click="AddButton_Click"
+                                ToolTipService.ToolTip="Add task"
+                                Style="{StaticResource DefaultButtonStyle}">
+                            <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE710;" FontSize="16"/>
+                        </Button>
+                        <Button x:Name="SettingsButton"
+                                Width="36" Height="36"
+                                Padding="0"
+                                Click="SettingsButton_Click"
+                                ToolTipService.ToolTip="Settings"
+                                Style="{StaticResource DefaultButtonStyle}">
+                            <FontIcon FontFamily="Segoe Fluent Icons" Glyph="&#xE713;" FontSize="16"/>
+                        </Button>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- Task list -->
+            <ScrollViewer x:Name="TaskScrollViewer"
+              Grid.Row="1" 
+              VerticalScrollBarVisibility="Auto"
+              VerticalAlignment="Stretch"
+              IsScrollInertiaEnabled="True">
+                <StackPanel x:Name="TaskListPanel" Padding="8,4,8,8" Spacing="4"/>
+            </ScrollViewer>
+        </Grid>
+    </Border>
+</Window>
